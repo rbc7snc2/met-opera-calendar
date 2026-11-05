@@ -9,6 +9,13 @@ SUMMARY:Met Opera: Tosca
 UID:4ba4a0291482455e4e475c1b7410cb7b
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Conductor: Yannick Nézet-Séguin\nSoloist: Erin Morley
+DURATION:PT3H
+DTSTART:20270611T230000Z
+SUMMARY:Met Opera: Mahler Symphony Number 8
+UID:1b6ea090ef6e0713e9f4cd4c846cd18f
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Benoit/Alcindoro: Donald Maxwell\nColline: Adolfo Corrado\nConductor: Daniele Rustioni\nMarcello: Adam Plachetka\nMimì: Ermonela Jaho\nMusetta: Kathryn Lewek\nRodolfo: Pene Pati\nSchaunard: Germán Olvera
 DURATION:PT3H5M
 DTSTART:20270417T170000Z
@@ -31,7 +38,7 @@ UID:49683af9114ef8f2d88df6e083653172
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Anna Sørensen: Elza van den Heever\nConductor: Dalia Stasevska\nFather Palmer: Kyle Ketelsen\nGeneral Audebert: James Creswell\nJonathan Dale: Ben Reisinger\nLt. Audebert: Mattia Olivieri\nLt. Gordon: Justin Austin\nLt. Horstmayer: Ryan McKinny\nNikolaus Sprink: Ben Bliss\nPonchel: Rolando Villazón
-DURATION:PT3H
+DURATION:PT2H33M
 DTSTART:20270314T010000Z
 SUMMARY:Met Opera: Silent Night
 UID:6568525d397cf84993bcb7e58ef21410
@@ -51,7 +58,7 @@ SUMMARY:Met Opera: Macbeth
 UID:7853c63fac9fb95cda002aed2a18ad60
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Annina: Eve Gigliotti\nBaron Ochs: Günther Groissböck\nConductor: Yannick Nézet-Séguin\nFaninal: Brian Mulligan\nInnkeeper: Thomas Capobianco\nItalian Singer: Matthew Polenzani\nMajor-Domo I: Tony Stevenson\nMarianne Leitmetzerin: Alexandria Shiner\nMarschallin: Rachel Willis-Sørensen\nNotary: Robert Pomakov\nOctavian: Emily D’Angelo\nPolice Commissar: Scott Conner\nSophie: Ying Fang\nValzacchi: Brenton Ryan\nWaiter 1: Nicholas Nestorak\nWaiter 3: Christopher Job\nWaiter 4: Richard Bernstein
+DESCRIPTION:Annina: Eve Gigliotti\nBaron Ochs: Günther Groissböck\nConductor: Yannick Nézet-Séguin\nFaninal: Brian Mulligan\nInnkeeper: Thomas Capobianco\nItalian Singer: Matthew Polenzani\nMajor-Domo I: Tony Stevenson\nMajor-Domo II: Catherine Hamilton\nMarianne Leitmetzerin: Alexandria Shiner\nMarschallin: Rachel Willis-Sørensen\nNotary: Robert Pomakov\nOctavian: Emily D’Angelo\nPolice Commissar: Scott Conner\nSophie: Ying Fang\nValzacchi: Brenton Ryan\nWaiter 1: Nicholas Nestorak\nWaiter 3: Christopher Job\nWaiter 4: Richard Bernstein
 DURATION:PT4H20M
 DTSTART:20270327T160000Z
 SUMMARY:Met Opera: Der Rosenkavalier
@@ -72,28 +79,28 @@ SUMMARY:Met Opera: Macbeth
 UID:9a47b6fccdcdd566322a87e6286b9d01
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Bevins: Jonah Hoskins\nConductor: Yannick Nézet-Séguin\nLincoln: Peter Mattei\nMiss Elise Traynor: Anthony Roth Costanzo\nMr. Baron: Craig Colclough\nMrs. Baron: Stephanie Blythe\nMrs. Francis Hodge: Janai Brugger\nReverend: Christine Goerke\nThomas Havens: Joshua Blue\nVollman: Ryan McKinny\nWillie Lincoln: Everett Sobers
-DURATION:PT3H
+DESCRIPTION:Bevins: Jonah Hoskins\nConductor: Yannick Nézet-Séguin\nLincoln: Peter Mattei\nMiss Elise Traynor: Anthony Roth Costanzo\nMr. Baron: Craig Colclough\nMrs. Baron: Stephanie Blythe\nMrs. Francis Hodge: Janai Brugger\nReverend: Christine Goerke\nThomas Havens: Joshua Blue\nVollman: Ryan McKinny\nWillie Lincoln: Michael Hurst
+DURATION:PT2H40M
 DTSTART:20261104T003000Z
 SUMMARY:Met Opera: Lincoln in the Bardo
 UID:0393ba452bf8f9666ece58bc55edd9cf
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Bevins: Jonah Hoskins\nConductor: Yannick Nézet-Séguin\nLincoln: Peter Mattei\nMiss Elise Traynor: Anthony Roth Costanzo\nMr. Baron: Craig Colclough\nMrs. Baron: Stephanie Blythe\nMrs. Francis Hodge: Janai Brugger\nReverend: Christine Goerke\nThomas Havens: Joshua Blue\nVollman: Ryan McKinny\nWillie Lincoln: Everett Sobers
-DURATION:PT3H
+DURATION:PT2H40M
 DTSTART:20261107T180000Z
 SUMMARY:Met Opera: Lincoln in the Bardo
 UID:c79baa28522649e104c212e47686d111
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Anna Sørensen: Elza van den Heever\nConductor: Dalia Stasevska\nFather Palmer: Kyle Ketelsen\nGeneral Audebert: James Creswell\nJonathan Dale: Ben Reisinger\nLt. Audebert: Mattia Olivieri\nLt. Gordon: Justin Austin\nLt. Horstmayer: Ryan McKinny\nNikolaus Sprink: Ben Bliss\nPonchel: Rolando Villazón
-DURATION:PT3H
+DURATION:PT2H33M
 DTSTART:20270401T230000Z
 SUMMARY:Met Opera: Silent Night
 UID:6cc7f3867447579a69f41e7b247d2e70
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Benoit/Alcindoro: Donald Maxwell\nColline: Le Bu\nConductor: Ramón Tebar\nMarcello: Hansung Yoo\nMimì: Juliana Grigoryan\nMusetta: Rosa Feola\nRodolfo: Stephen Costello\nSchaunard: Gihoon	Kim
+DESCRIPTION:Benoit/Alcindoro: Donald Maxwell\nColline: Le Bu\nConductor: Ramón Tebar\nMarcello: Hansung Yoo\nMimì: Juliana Grigoryan\nMusetta: Rosa Feola\nRodolfo: Freddie De Tommaso\nSchaunard: Gihoon	Kim
 DURATION:PT3H5M
 DTSTART:20261016T233000Z
 SUMMARY:Met Opera: La Boheme
@@ -135,8 +142,8 @@ SUMMARY:Met Opera: Macbeth
 UID:1283296f2235bd13df160a95b6d4e545
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Conductor: Tomáš Hanus\nJenufa: Asmik Grigorian\nKostelnicka: Nina Stemme\nLaca: Allan Clayton\nŠteva: Sean Panikkar
-DURATION:PT3H
+DESCRIPTION:Conductor: Tomáš Hanus\nGrandmother Buryja: Elena Zaremba\nJenufa: Asmik Grigorian\nKostelnicka: Nina Stemme\nLaca: Sean Panikkar\nŠteva: Ryan Capozzo
+DURATION:PT3H30M
 DTSTART:20261201T003000Z
 SUMMARY:Met Opera: Jenufa
 UID:343f82bf1c9b452e631c8b95ae7c4fff
@@ -163,7 +170,7 @@ SUMMARY:Met Opera: Aida
 UID:66cddffa384d718fa674ed3c4d6cec84
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Ashby: Harold Wilson\nBello: Ben Brady\nBilly Jackrabbit: Paul Corona\nConductor: Keri-Lynn Wilson\nDick Johnson: SeokJong Baek\nHarry: Joshua Blue\nJake Rance: Christopher Maltman\nLarkens: Thomas Glass\nMinnie: Vida Miknevičiūtė\nNick: William Burden\nSid: Jeongcheol Cha\nSonora: Ricardo José Rivera\nTrin: Alex Boyer\nWowkle: Sarah Saturnino
+DESCRIPTION:Ashby: Harold Wilson\nBello: Ben Brady\nBilly Jackrabbit: Paul Corona\nConductor: Keri-Lynn Wilson\nDick Johnson: SeokJong Baek\nHarry: Joshua Blue\nJack Rance: Christopher Maltman\nJake Rance: Christopher Maltman\nLarkens: Thomas Glass\nMinnie: Vida Miknevičiūtė\nNick: William Burden\nSid: Jeongcheol Cha\nSonora: Ricardo José Rivera\nTrin: Alex Boyer\nWowkle: Sarah Saturnino
 DURATION:PT3H
 DTSTART:20270117T010000Z
 SUMMARY:Met Opera: La Fanciulla del West
@@ -178,7 +185,7 @@ UID:0b29b44f0cad2f8bece07fa667297ac2
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Bevins: Jonah Hoskins\nConductor: Yannick Nézet-Séguin\nLincoln: Peter Mattei\nMiss Elise Traynor: Anthony Roth Costanzo\nMr. Baron: Craig Colclough\nMrs. Baron: Stephanie Blythe\nMrs. Francis Hodge: Janai Brugger\nReverend: Christine Goerke\nThomas Havens: Joshua Blue\nVollman: Ryan McKinny\nWillie Lincoln: Everett Sobers
-DURATION:PT3H
+DURATION:PT2H40M
 DTSTART:20261024T170000Z
 SUMMARY:Met Opera: Lincoln in the Bardo
 UID:59ea4626e7a95c79214f6ae7fb54f8cd
@@ -191,14 +198,14 @@ SUMMARY:Met Opera: Samson et Dalila
 UID:aaca0dccf288c109b1d214833485a6b6
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Angel Blue\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Amartuvshin Enkhbat\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
+DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Amartuvshin Enkhbat\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
 DURATION:PT2H55M
 DTSTART:20270112T000000Z
 SUMMARY:Met Opera: Otello
 UID:de869dfc6a27bc1e513835f52a85c555
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Angel Blue\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Amartuvshin Enkhbat\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
+DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Amartuvshin Enkhbat\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
 DURATION:PT2H55M
 DTSTART:20270121T000000Z
 SUMMARY:Met Opera: Otello
@@ -206,7 +213,7 @@ UID:37bca613db6415d5e21d998164108b17
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Anna Sørensen: Elza van den Heever\nConductor: Dalia Stasevska\nFather Palmer: Kyle Ketelsen\nGeneral Audebert: James Creswell\nJonathan Dale: Ben Reisinger\nLt. Audebert: Mattia Olivieri\nLt. Gordon: Justin Austin\nLt. Horstmayer: Ryan McKinny\nNikolaus Sprink: Ben Bliss\nPonchel: Rolando Villazón
-DURATION:PT3H
+DURATION:PT2H33M
 DTSTART:20270316T233000Z
 SUMMARY:Met Opera: Silent Night
 UID:562f7511a2dc9753b7efba0af7258efc
@@ -219,7 +226,7 @@ SUMMARY:Met Opera: The Magic Flute
 UID:ea4cbc9dfe10e55446037b2c8c871627
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Angel Blue\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Amartuvshin Enkhbat\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
+DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Amartuvshin Enkhbat\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
 DURATION:PT2H55M
 DTSTART:20270124T010000Z
 SUMMARY:Met Opera: Otello
@@ -233,8 +240,8 @@ SUMMARY:Met Opera: Cosi fan Tutte
 UID:599b95b2724690cd25496d6cfbb16881
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Anna Sørensen: Elza van den Heever\nConductor: Dalia Stasevska\nFather Palmer: Kyle Ketelsen\nGeneral Audebert: James Creswell\nJonathan Dale: Ben Reisinger\nLt. Audebert: Mattia Olivieri\nLt. Gordon: Justin Austin\nLt. Horstmayer: Ryan McKinny\nNikolaus Sprink: Ben Bliss\nPonchel: Rolando Villazón
-DURATION:PT3H
+DESCRIPTION:Anna Sørensen: Elza van den Heever\nBritish Major: Raymond Aceto\nConductor: Dalia Stasevska\nFather Palmer: Kyle Ketelsen\nGeneral Audebert: James Creswell\nJonathan Dale: Ben Reisinger\nKronprinz: Chad Shelton\nLt. Audebert: Mattia Olivieri\nLt. Gordon: Justin Austin\nLt. Horstmayer: Ryan McKinny\nMadeleine Audebert: Emma Marhefka\nNikolaus Sprink: Ben Bliss\nPonchel: Rolando Villazón
+DURATION:PT2H33M
 DTSTART:20270309T010000Z
 SUMMARY:Met Opera: Silent Night
 UID:f4f6274be5190ec30db6b326d56e20ae
@@ -261,21 +268,21 @@ SUMMARY:Met Opera: Tosca
 UID:5eaa30ae86a94ea1138c514c4ad1ccc3
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Benoit/Alcindoro: Donald Maxwell\nColline: Le Bu\nConductor: Ramón Tebar\nMarcello: Hansung Yoo\nMimì: Juliana Grigoryan\nMusetta: Rosa Feola\nRodolfo: Stephen Costello\nSchaunard: Gihoon	Kim
+DESCRIPTION:Benoit/Alcindoro: Donald Maxwell\nColline: Le Bu\nConductor: Ramón Tebar\nMarcello: Hansung Yoo\nMimì: Juliana Grigoryan\nMusetta: Rosa Feola\nRodolfo: Freddie De Tommaso\nSchaunard: Gihoon	Kim
 DURATION:PT3H5M
 DTSTART:20261010T170000Z
 SUMMARY:Met Opera: La Boheme
 UID:f3606bd52629ca68af7aaa9d04acd460
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cecil: Mihai Damian\nConductor: Enrique Mazzola\nElisabetta: Angela Meade\nLeicester: René Barbera\nMaria Stuarda: Lisette Oropesa\nTalbot: Adolfo Corrado
+DESCRIPTION:Anna: Meridian Prall\nCecil: Mihai Damian\nConductor: Enrique Mazzola\nElisabetta: Angela Meade\nLeicester: René Barbera\nMaria Stuarda: Lisette Oropesa\nTalbot: Adolfo Corrado
 DURATION:PT2H55M
 DTSTART:20261220T010000Z
 SUMMARY:Met Opera: Maria Stuarda
 UID:6bad0f09104b6da0ce65d243c733fabd
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Banquo: Ryan Speedo Green\nConductor: Yannick Nézet-Séguin\nLady Macbeth: Lise Davidsen\nMacbeth: Quinn Kelsey\nMacduff: Freddie De Tommaso
+DESCRIPTION:Banquo: Ryan Speedo Green\nComposers: Bradley Garvin\nConductor: Yannick Nézet-Séguin\nLady Macbeth: Lise Davidsen\nMacbeth: Quinn Kelsey\nMacduff: Freddie De Tommaso
 DURATION:PT3H
 DTSTART:20260929T233000Z
 SUMMARY:Met Opera: Macbeth
@@ -289,7 +296,7 @@ SUMMARY:Met Opera: Der Rosenkavalier
 UID:ef4158349b6594aea4970c7f0a8dfa77
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Aida: Angel Blue\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nPriestess: Katie Van Kooten\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
+DESCRIPTION:Aida: Marigona Qerkezi\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nPriestess: Katie Van Kooten\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
 DURATION:PT3H15M
 DTSTART:20270406T233000Z
 SUMMARY:Met Opera: Aida
@@ -310,7 +317,7 @@ SUMMARY:Met Opera: Medea
 UID:eb515f96900fd24756d9524a28055d37
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:1st Lady: Jasmin Ward\n2nd Armed Man: Richard Bernstein\n2nd Lady: Briana Hunter\n2nd Priest: David Blalock\nConductor: Patrick Furrer\nMonostatos: Thomas Capobianco\nPamina: Kathryn Lewek\nPapageno: Gordon Bintner\nQueen of the Night: Jeni Houser\nSarastro: In Sung Sim\nSpeaker: Nicholas Newton\nTamino: David Portillo
+DESCRIPTION:1st Lady: Jasmin Ward\n2nd Armed Man: Richard Bernstein\n2nd Lady: Briana Hunter\n2nd Priest: David Blalock\nConductor: Patrick Furrer\nMonostatos: Thomas Capobianco\nPamina: Kathryn Lewek\nPapagena: Laura Santamaria\nPapageno: Gordon Bintner\nQueen of the Night: Jeni Houser\nSarastro: In Sung Sim\nSpeaker: Nicholas Newton\nTamino: David Portillo
 DURATION:PT1H30M
 DTSTART:20270102T230000Z
 SUMMARY:Met Opera: The Magic Flute
@@ -324,7 +331,7 @@ SUMMARY:Met Opera: Samson et Dalila
 UID:46a9236e0e60dbdb1aae9465d8f14e3a
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:1st Lady: Jasmin Ward\n2nd Armed Man: Richard Bernstein\n2nd Lady: Briana Hunter\n2nd Priest: David Blalock\nConductor: Nicholas Carter\nMonostatos: Thomas Capobianco\nPamina: Emma Marhefka\nPapageno: Gordon Bintner\nQueen of the Night: Jeni Houser\nSarastro: In Sung Sim\nSpeaker: Nicholas Newton\nTamino: David Portillo
+DESCRIPTION:1st Lady: Jasmin Ward\n2nd Armed Man: Richard Bernstein\n2nd Lady: Briana Hunter\n2nd Priest: David Blalock\nConductor: Nicholas Carter\nMonostatos: Thomas Capobianco\nPamina: Emma Marhefka\nPapagena: Laura Santamaria\nPapageno: Gordon Bintner\nQueen of the Night: Jeni Houser\nSarastro: In Sung Sim\nSpeaker: Nicholas Newton\nTamino: David Portillo
 DURATION:PT1H30M
 DTSTART:20261213T190000Z
 SUMMARY:Met Opera: The Magic Flute
@@ -338,15 +345,22 @@ SUMMARY:Met Opera: Parsifal
 UID:70c75ef3c69c34e670f6abb22ad4a004
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Anna Sørensen: Elza van den Heever\nConductor: Dalia Stasevska\nFather Palmer: Kyle Ketelsen\nGeneral Audebert: James Creswell\nJonathan Dale: Ben Reisinger\nLt. Audebert: Mattia Olivieri\nLt. Gordon: Justin Austin\nLt. Horstmayer: Ryan McKinny\nNikolaus Sprink: Ben Bliss\nPonchel: Rolando Villazón
+DESCRIPTION:Conductor: Yannick Nézet-Séguin\nSoloist: Russell Thomas
 DURATION:PT3H
+DTSTART:20270612T170000Z
+SUMMARY:Met Opera: Mahler Symphony Number 8
+UID:46f06aafd47b21807ce996e65d0524f2
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Anna Sørensen: Elza van den Heever\nConductor: Dalia Stasevska\nFather Palmer: Kyle Ketelsen\nGeneral Audebert: James Creswell\nJonathan Dale: Ben Reisinger\nLt. Audebert: Mattia Olivieri\nLt. Gordon: Justin Austin\nLt. Horstmayer: Ryan McKinny\nNikolaus Sprink: Ben Bliss\nPonchel: Rolando Villazón
+DURATION:PT2H33M
 DTSTART:20270328T000000Z
 SUMMARY:Met Opera: Silent Night
 UID:dc70c3898abdaa6a059b54fe152814b6
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Anna Sørensen: Elza van den Heever\nConductor: Dalia Stasevska\nFather Palmer: Kyle Ketelsen\nGeneral Audebert: James Creswell\nJonathan Dale: Ben Reisinger\nLt. Audebert: Mattia Olivieri\nLt. Gordon: Justin Austin\nLt. Horstmayer: Ryan McKinny\nNikolaus Sprink: Ben Bliss\nPonchel: Rolando Villazón
-DURATION:PT3H
+DURATION:PT2H33M
 DTSTART:20270312T003000Z
 SUMMARY:Met Opera: Silent Night
 UID:d913261da2b1b652c95b0c850aa6ab6c
@@ -366,21 +380,21 @@ SUMMARY:Met Opera: Cosi fan Tutte
 UID:dedee3eef082d7ae22776c9bf601b3f2
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cecil: Mihai Damian\nConductor: Enrique Mazzola\nElisabetta: Angela Meade\nLeicester: René Barbera\nMaria Stuarda: Lisette Oropesa\nTalbot: Adolfo Corrado
+DESCRIPTION:Anna: Meridian Prall\nCecil: Mihai Damian\nConductor: Enrique Mazzola\nElisabetta: Angela Meade\nLeicester: René Barbera\nMaria Stuarda: Lisette Oropesa\nTalbot: Adolfo Corrado
 DURATION:PT2H55M
 DTSTART:20261212T180000Z
 SUMMARY:Met Opera: Maria Stuarda
 UID:4fab19e3db68fa440a51b862d3e38a2f
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Benoit/Alcindoro: Donald Maxwell\nColline: Le Bu\nConductor: Ramón Tebar\nMarcello: Hansung Yoo\nMimì: Juliana Grigoryan\nMusetta: Rosa Feola\nRodolfo: Stephen Costello\nSchaunard: Gihoon	Kim
+DESCRIPTION:Benoit/Alcindoro: Donald Maxwell\nColline: Le Bu\nConductor: Ramón Tebar\nMarcello: Hansung Yoo\nMimì: Juliana Grigoryan\nMusetta: Rosa Feola\nRodolfo: Freddie De Tommaso\nSchaunard: Gihoon	Kim
 DURATION:PT3H5M
 DTSTART:20260927T190000Z
 SUMMARY:Met Opera: La Boheme
 UID:6afe36a161b651333ec5e0d591729b58
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Aida: Angel Blue\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nPriestess: Jasmin Ward\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
+DESCRIPTION:Aida: Ailyn Pérez\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nPriestess: Jasmin Ward\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
 DURATION:PT3H15M
 DTSTART:20270310T010000Z
 SUMMARY:Met Opera: Aida
@@ -394,11 +408,17 @@ SUMMARY:Met Opera: Macbeth
 UID:8e822fa97bd297e9667668c7ff180e37
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Bevins: Jonah Hoskins\nConductor: Yannick Nézet-Séguin\nLincoln: Peter Mattei\nMiss Elise Traynor: Anthony Roth Costanzo\nMr. Baron: Craig Colclough\nMrs. Baron: Stephanie Blythe\nMrs. Francis Hodge: Janai Brugger\nReverend: Christine Goerke\nThomas Havens: Joshua Blue\nVollman: Ryan McKinny\nWillie Lincoln: Michael Hurst
-DURATION:PT3H
+DESCRIPTION:Bevins: Jonah Hoskins\nConductor: Steven Osgood\nLincoln: Peter Mattei\nMiss Elise Traynor: Anthony Roth Costanzo\nMr. Baron: Craig Colclough\nMrs. Baron: Stephanie Blythe\nMrs. Francis Hodge: Janai Brugger\nReverend: Christine Goerke\nThomas Havens: Joshua Blue\nVollman: Ryan McKinny\nWillie Lincoln: Michael Hurst
+DURATION:PT2H40M
 DTSTART:20261101T000000Z
 SUMMARY:Met Opera: Lincoln in the Bardo
 UID:96389cf0ec1b655bdefcbb229d765865
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT3H
+DTSTART:20270525T220000Z
+SUMMARY:Met Opera: Met Opera Diamond Jubilee
+UID:764073b4fb7b0d4b4ec148f652f96201
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Cavaradossi: Matthew Polenzani\nConductor: Karel Mark Chichon\nSacristan: Patrick Carfizzi\nScarpia: Amartuvshin Enkhbat\nTosca: Eleonora Buratto
@@ -422,7 +442,7 @@ SUMMARY:Met Opera: Tosca
 UID:03ad126e7a179bb3e976344c03b3592a
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Aida: Angel Blue\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nPriestess: Jasmin Ward\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
+DESCRIPTION:Aida: Ailyn Pérez\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nPriestess: Jasmin Ward\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
 DURATION:PT3H15M
 DTSTART:20270321T000000Z
 SUMMARY:Met Opera: Aida
@@ -465,7 +485,7 @@ UID:0039156ca2e75e5c607c72ec6b0e6df1
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Bevins: Jonah Hoskins\nConductor: Yannick Nézet-Séguin\nLincoln: Peter Mattei\nMiss Elise Traynor: Anthony Roth Costanzo\nMr. Baron: Craig Colclough\nMrs. Baron: Stephanie Blythe\nMrs. Francis Hodge: Janai Brugger\nReverend: Christine Goerke\nThomas Havens: Joshua Blue\nVollman: Ryan McKinny\nWillie Lincoln: Everett Sobers
-DURATION:PT3H
+DURATION:PT2H40M
 DTSTART:20261029T233000Z
 SUMMARY:Met Opera: Lincoln in the Bardo
 UID:003c60c4fd0c99ad5438e93dc80b9b6e
@@ -478,8 +498,8 @@ SUMMARY:Met Opera: La Boheme
 UID:5804d254d59a12d1488d16770638a48b
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Conductor: Tomáš Hanus\nJenufa: Asmik Grigorian\nKostelnicka: Nina Stemme\nLaca: Allan Clayton\nŠteva: Sean Panikkar
-DURATION:PT3H
+DESCRIPTION:Conductor: Tomáš Hanus\nGrandmother Buryja: Elena Zaremba\nJenufa: Asmik Grigorian\nKostelnicka: Nina Stemme\nLaca: Sean Panikkar\nŠteva: Ryan Capozzo
+DURATION:PT3H30M
 DTSTART:20261205T003000Z
 SUMMARY:Met Opera: Jenufa
 UID:9a1f5a6b8712b2bb86534704f634b013
@@ -506,35 +526,35 @@ SUMMARY:Met Opera: Aida
 UID:3152fd9d814c9358dd35aa3125a734f2
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Ashby: Harold Wilson\nBello: Ben Brady\nBilly Jackrabbit: Paul Corona\nConductor: Keri-Lynn Wilson\nDick Johnson: SeokJong Baek\nHarry: Joshua Blue\nJake Rance: Christopher Maltman\nLarkens: Thomas Glass\nMinnie: Vida Miknevičiūtė\nNick: William Burden\nSid: Jeongcheol Cha\nSonora: Ricardo José Rivera\nTrin: Alex Boyer\nWowkle: Sarah Saturnino
+DESCRIPTION:Ashby: Harold Wilson\nBello: Ben Brady\nBilly Jackrabbit: Paul Corona\nConductor: Keri-Lynn Wilson\nDick Johnson: SeokJong Baek\nHarry: Joshua Blue\nJack Rance: Christopher Maltman\nJake Rance: Christopher Maltman\nLarkens: Thomas Glass\nMinnie: Vida Miknevičiūtė\nNick: William Burden\nSid: Jeongcheol Cha\nSonora: Ricardo José Rivera\nTrin: Alex Boyer\nWowkle: Sarah Saturnino
 DURATION:PT3H
 DTSTART:20270114T000000Z
 SUMMARY:Met Opera: La Fanciulla del West
 UID:c5ccc7921d29f5ced23419d0e4025a0e
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Angel Blue\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Amartuvshin Enkhbat\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
+DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Amartuvshin Enkhbat\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
 DURATION:PT2H55M
 DTSTART:20270127T003000Z
 SUMMARY:Met Opera: Otello
 UID:d904edff84f910325c13a8a3bd86a747
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Aida: Angel Blue\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nPriestess: Katie Van Kooten\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
+DESCRIPTION:Aida: Marigona Qerkezi\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nPriestess: Katie Van Kooten\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
 DURATION:PT3H15M
 DTSTART:20270402T233000Z
 SUMMARY:Met Opera: Aida
 UID:baeefc879541db2a6f10e6da847dc27d
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Benoit/Alcindoro: Donald Maxwell\nColline: Le Bu\nConductor: Ramón Tebar\nMarcello: Hansung Yoo\nMimì: Juliana Grigoryan\nMusetta: Rosa Feola\nRodolfo: Stephen Costello\nSchaunard: Gihoon	Kim
+DESCRIPTION:Benoit/Alcindoro: Donald Maxwell\nColline: Le Bu\nConductor: Ramón Tebar\nMarcello: Hansung Yoo\nMimì: Juliana Grigoryan\nMusetta: Rosa Feola\nRodolfo: Adam Smith\nSchaunard: Gihoon	Kim
 DURATION:PT3H5M
 DTSTART:20261001T233000Z
 SUMMARY:Met Opera: La Boheme
 UID:e0233284ca2fddf6fbb324759c1d7cfa
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cecil: Mihai Damian\nConductor: Enrique Mazzola\nElisabetta: Angela Meade\nLeicester: René Barbera\nMaria Stuarda: Lisette Oropesa\nTalbot: Adolfo Corrado
+DESCRIPTION:Anna: Meridian Prall\nCecil: Mihai Damian\nConductor: Enrique Mazzola\nElisabetta: Angela Meade\nLeicester: René Barbera\nMaria Stuarda: Lisette Oropesa\nTalbot: Adolfo Corrado
 DURATION:PT2H55M
 DTSTART:20261210T003000Z
 SUMMARY:Met Opera: Maria Stuarda
@@ -555,7 +575,7 @@ SUMMARY:Met Opera: Tosca
 UID:d58fcbf00fe7450ab42f480667ff487d
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Aida: Angel Blue\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
+DESCRIPTION:Aida: Marigona Qerkezi\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
 DURATION:PT3H15M
 DTSTART:20270415T230000Z
 SUMMARY:Met Opera: Aida
@@ -569,21 +589,21 @@ SUMMARY:Met Opera: Manon
 UID:9e08485b81b021fc2863bc02f42f220b
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Annina: Eve Gigliotti\nBaron Ochs: Günther Groissböck\nConductor: Yannick Nézet-Séguin\nFaninal: Brian Mulligan\nInnkeeper: Thomas Capobianco\nItalian Singer: Matthew Polenzani\nMajor-Domo I: Tony Stevenson\nMarianne Leitmetzerin: Alexandria Shiner\nMarschallin: Rachel Willis-Sørensen\nNotary: Robert Pomakov\nOctavian: Emily D’Angelo\nPolice Commissar: Scott Conner\nSophie: Ying Fang\nValzacchi: Brenton Ryan\nWaiter 1: Nicholas Nestorak\nWaiter 3: Christopher Job\nWaiter 4: Richard Bernstein
+DESCRIPTION:Annina: Eve Gigliotti\nBaron Ochs: Günther Groissböck\nConductor: Yannick Nézet-Séguin\nFaninal: Brian Mulligan\nInnkeeper: Thomas Capobianco\nItalian Singer: Matthew Polenzani\nMajor-Domo I: Tony Stevenson\nMajor-Domo II: Catherine Hamilton\nMarianne Leitmetzerin: Alexandria Shiner\nMarschallin: Rachel Willis-Sørensen\nNotary: Robert Pomakov\nOctavian: Emily D’Angelo\nPolice Commissar: Scott Conner\nSophie: Ying Fang\nValzacchi: Brenton Ryan\nWaiter 1: Nicholas Nestorak\nWaiter 3: Christopher Job\nWaiter 4: Richard Bernstein
 DURATION:PT4H20M
 DTSTART:20270324T230000Z
 SUMMARY:Met Opera: Der Rosenkavalier
 UID:4228d7a67787be3d689f4f595e418dc3
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Aida: Angel Blue\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nPriestess: Jasmin Ward\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
+DESCRIPTION:Aida: Ailyn Pérez\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nPriestess: Jasmin Ward\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
 DURATION:PT3H15M
 DTSTART:20270325T230000Z
 SUMMARY:Met Opera: Aida
 UID:09fbb3602445435c70582574e655393d
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Aida: Angel Blue\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nPriestess: Jasmin Ward\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
+DESCRIPTION:Aida: Ailyn Pérez\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nPriestess: Jasmin Ward\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
 DURATION:PT3H15M
 DTSTART:20270313T180000Z
 SUMMARY:Met Opera: Aida
@@ -597,11 +617,17 @@ SUMMARY:Met Opera: Aida
 UID:5cfad584d10be79737f6cb7b95b3b24d
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Ashby: Harold Wilson\nBello: Ben Brady\nBilly Jackrabbit: Paul Corona\nConductor: Keri-Lynn Wilson\nDick Johnson: SeokJong Baek\nHarry: Joshua Blue\nJake Rance: Christopher Maltman\nLarkens: Thomas Glass\nMinnie: Vida Miknevičiūtė\nNick: William Burden\nSid: Jeongcheol Cha\nSonora: Ricardo José Rivera\nTrin: Alex Boyer\nWowkle: Sarah Saturnino
+DESCRIPTION:Ashby: Harold Wilson\nBello: Ben Brady\nBilly Jackrabbit: Paul Corona\nConductor: Keri-Lynn Wilson\nDick Johnson: SeokJong Baek\nHarry: Joshua Blue\nJack Rance: Christopher Maltman\nJake Rance: Christopher Maltman\nLarkens: Thomas Glass\nMinnie: Vida Miknevičiūtė\nNick: William Burden\nSid: Jeongcheol Cha\nSonora: Ricardo José Rivera\nTrin: Alex Boyer\nWowkle: Sarah Saturnino
 DURATION:PT3H
 DTSTART:20270120T000000Z
 SUMMARY:Met Opera: La Fanciulla del West
 UID:ed1f4edbd5346a2a418ce2fce0353eb0
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT3H
+DTSTART:20261119T003000Z
+SUMMARY:Met Opera: Asmik Grigorian in Concert
+UID:1ae0b8f8729b5e11d2d5959c00eb5755
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Benoit/Alcindoro: Richard Bernstein\nColline: William Guanbo Su\nConductor: Ramón Tebar\nMarcello: Anthony Clark Evans\nMimì: Kristina Mkhitaryan\nMusetta: Inna Demenkova\nRodolfo: Adam Smith\nSchaunard: Ricardo José Rivera
@@ -625,8 +651,8 @@ SUMMARY:Met Opera: Cosi fan Tutte
 UID:7e4519c32b7bcf73c07bc623c12f110c
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Conductor: Tomáš Hanus\nJenufa: Asmik Grigorian\nKostelnicka: Nina Stemme\nLaca: Allan Clayton\nŠteva: Sean Panikkar
-DURATION:PT3H
+DESCRIPTION:Conductor: Tomáš Hanus\nGrandmother Buryja: Elena Zaremba\nJenufa: Asmik Grigorian\nKostelnicka: Nina Stemme\nLaca: Sean Panikkar\nŠteva: Ryan Capozzo
+DURATION:PT3H30M
 DTSTART:20261117T003000Z
 SUMMARY:Met Opera: Jenufa
 UID:1e8a75241cdeaf167c875af8f0490952
@@ -639,14 +665,14 @@ SUMMARY:Met Opera: The Magic Flute
 UID:3e7d20824f9093282d16e46abdece957
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:1st Lady: Jasmin Ward\n2nd Armed Man: Richard Bernstein\n2nd Lady: Briana Hunter\n2nd Priest: David Blalock\nConductor: Nicholas Carter\nMonostatos: Thomas Capobianco\nPamina: Emma Marhefka\nPapageno: Gordon Bintner\nQueen of the Night: Jeni Houser\nSarastro: In Sung Sim\nSpeaker: Nicholas Newton\nTamino: David Portillo
+DESCRIPTION:1st Lady: Jasmin Ward\n2nd Armed Man: Richard Bernstein\n2nd Lady: Briana Hunter\n2nd Priest: David Blalock\nConductor: Nicholas Carter\nMonostatos: Thomas Capobianco\nPamina: Emma Marhefka\nPapagena: Laura Santamaria\nPapageno: Gordon Bintner\nQueen of the Night: Jeni Houser\nSarastro: In Sung Sim\nSpeaker: Nicholas Newton\nTamino: David Portillo
 DURATION:PT1H30M
 DTSTART:20261219T180000Z
 SUMMARY:Met Opera: The Magic Flute
 UID:94b3879632e0ee64a9c1cbdc2a88ddd2
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cecil: Mihai Damian\nConductor: Enrique Mazzola\nElisabetta: Angela Meade\nLeicester: René Barbera\nMaria Stuarda: Lisette Oropesa\nTalbot: Adolfo Corrado
+DESCRIPTION:Anna: Meridian Prall\nCecil: Mihai Damian\nConductor: Enrique Mazzola\nElisabetta: Angela Meade\nLeicester: René Barbera\nMaria Stuarda: Lisette Oropesa\nTalbot: Adolfo Corrado
 DURATION:PT2H55M
 DTSTART:20261223T003000Z
 SUMMARY:Met Opera: Maria Stuarda
@@ -675,7 +701,7 @@ UID:aef3f415071e81152b198c37673c6c6b
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Anna Sørensen: Elza van den Heever\nConductor: Dalia Stasevska\nFather Palmer: Kyle Ketelsen\nGeneral Audebert: James Creswell\nJonathan Dale: Ben Reisinger\nLt. Audebert: Mattia Olivieri\nLt. Gordon: Justin Austin\nLt. Horstmayer: Ryan McKinny\nNikolaus Sprink: Ben Bliss\nPonchel: Rolando Villazón
-DURATION:PT3H
+DURATION:PT2H33M
 DTSTART:20270320T170000Z
 SUMMARY:Met Opera: Silent Night
 UID:58d39c9f6028e4d5bae7c63e99d3a2c4
@@ -744,7 +770,7 @@ SUMMARY:Met Opera: Medea
 UID:fe7ead94453d9ff3dc5b28c10d387ba5
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Ashby: Harold Wilson\nBello: Ben Brady\nBilly Jackrabbit: Paul Corona\nConductor: Keri-Lynn Wilson\nDick Johnson: SeokJong Baek\nHarry: Joshua Blue\nJake Rance: Christopher Maltman\nLarkens: Thomas Glass\nMinnie: Vida Miknevičiūtė\nNick: William Burden\nSid: Jeongcheol Cha\nSonora: Ricardo José Rivera\nTrin: Alex Boyer\nWowkle: Sarah Saturnino
+DESCRIPTION:Ashby: Harold Wilson\nBello: Ben Brady\nBilly Jackrabbit: Paul Corona\nConductor: Keri-Lynn Wilson\nDick Johnson: SeokJong Baek\nHarry: Joshua Blue\nJack Rance: Christopher Maltman\nJake Rance: Christopher Maltman\nLarkens: Thomas Glass\nMinnie: Vida Miknevičiūtė\nNick: William Burden\nSid: Jeongcheol Cha\nSonora: Ricardo José Rivera\nTrin: Alex Boyer\nWowkle: Sarah Saturnino
 DURATION:PT3H
 DTSTART:20270106T003000Z
 SUMMARY:Met Opera: La Fanciulla del West
@@ -786,7 +812,7 @@ SUMMARY:Met Opera: Macbeth
 UID:ced37cd11e5645c9097bfec79fdbec9b
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:1st Lady: Jasmin Ward\n2nd Armed Man: Richard Bernstein\n2nd Lady: Briana Hunter\n2nd Priest: David Blalock\nConductor: Patrick Furrer\nMonostatos: Thomas Capobianco\nPamina: Kathryn Lewek\nPapageno: Gordon Bintner\nQueen of the Night: Olga Pudova\nSarastro: In Sung Sim\nSpeaker: Nicholas Newton\nTamino: David Portillo
+DESCRIPTION:1st Lady: Jasmin Ward\n2nd Armed Man: Richard Bernstein\n2nd Lady: Briana Hunter\n2nd Priest: David Blalock\nConductor: Patrick Furrer\nMonostatos: Thomas Capobianco\nPamina: Kathryn Lewek\nPapagena: Laura Santamaria\nPapageno: Gordon Bintner\nQueen of the Night: Olga Pudova\nSarastro: In Sung Sim\nSpeaker: Nicholas Newton\nTamino: David Portillo
 DURATION:PT1H30M
 DTSTART:20261230T170000Z
 SUMMARY:Met Opera: The Magic Flute
@@ -814,7 +840,7 @@ SUMMARY:Met Opera: La Boheme
 UID:49175aa26cf562865861a49c103a0218
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Ashby: Harold Wilson\nBello: Ben Brady\nBilly Jackrabbit: Paul Corona\nConductor: Keri-Lynn Wilson\nDick Johnson: SeokJong Baek\nHarry: Joshua Blue\nJake Rance: Christopher Maltman\nLarkens: Thomas Glass\nMinnie: Vida Miknevičiūtė\nNick: William Burden\nSid: Jeongcheol Cha\nSonora: Ricardo José Rivera\nTrin: Alex Boyer\nWowkle: Sarah Saturnino
+DESCRIPTION:Ashby: Harold Wilson\nBello: Ben Brady\nBilly Jackrabbit: Paul Corona\nConductor: Keri-Lynn Wilson\nDick Johnson: SeokJong Baek\nHarry: Joshua Blue\nJack Rance: Christopher Maltman\nJake Rance: Christopher Maltman\nLarkens: Thomas Glass\nMinnie: Vida Miknevičiūtė\nNick: William Burden\nSid: Jeongcheol Cha\nSonora: Ricardo José Rivera\nTrin: Alex Boyer\nWowkle: Sarah Saturnino
 DURATION:PT3H
 DTSTART:20270109T003000Z
 SUMMARY:Met Opera: La Fanciulla del West
@@ -849,7 +875,7 @@ SUMMARY:Met Opera: Medea
 UID:165872d0014812e15b7a0334b14635d9
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Ashby: Harold Wilson\nBello: Ben Brady\nBilly Jackrabbit: Paul Corona\nConductor: Keri-Lynn Wilson\nDick Johnson: SeokJong Baek\nHarry: Joshua Blue\nJake Rance: Christopher Maltman\nLarkens: Thomas Glass\nMinnie: Vida Miknevičiūtė\nNick: William Burden\nSid: Jeongcheol Cha\nSonora: Ricardo José Rivera\nTrin: Alex Boyer\nWowkle: Sarah Saturnino
+DESCRIPTION:Ashby: Harold Wilson\nBello: Ben Brady\nBilly Jackrabbit: Paul Corona\nConductor: Keri-Lynn Wilson\nDick Johnson: SeokJong Baek\nHarry: Joshua Blue\nJack Rance: Christopher Maltman\nJake Rance: Christopher Maltman\nLarkens: Thomas Glass\nMinnie: Vida Miknevičiūtė\nNick: William Burden\nSid: Jeongcheol Cha\nSonora: Ricardo José Rivera\nTrin: Alex Boyer\nWowkle: Sarah Saturnino
 DURATION:PT3H
 DTSTART:20270128T003000Z
 SUMMARY:Met Opera: La Fanciulla del West
@@ -884,15 +910,15 @@ SUMMARY:Met Opera: Cosi fan Tutte
 UID:6282b5d881d4dcd6293fc67cb395d9ba
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Aida: Angel Blue\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nPriestess: Katie Van Kooten\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
+DESCRIPTION:Aida: Ailyn Pérez\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nPriestess: Katie Van Kooten\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
 DURATION:PT3H15M
 DTSTART:20270329T230000Z
 SUMMARY:Met Opera: Aida
 UID:236c17cf48e99a22f2cbcdc74f1525bc
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Conductor: Tomáš Hanus\nJenufa: Asmik Grigorian\nKostelnicka: Nina Stemme\nLaca: Allan Clayton\nŠteva: Sean Panikkar
-DURATION:PT3H
+DESCRIPTION:Conductor: Tomáš Hanus\nGrandmother Buryja: Elena Zaremba\nJenufa: Asmik Grigorian\nKostelnicka: Nina Stemme\nLaca: Sean Panikkar\nŠteva: Ryan Capozzo
+DURATION:PT3H30M
 DTSTART:20261124T003000Z
 SUMMARY:Met Opera: Jenufa
 UID:247df241359628476687561e3e59503d
@@ -905,8 +931,8 @@ SUMMARY:Met Opera: Macbeth
 UID:81a1c384bfab859d75b791d21bc50bc9
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Conductor: Tomáš Hanus\nJenufa: Asmik Grigorian\nKostelnicka: Nina Stemme\nLaca: Allan Clayton\nŠteva: Sean Panikkar
-DURATION:PT3H
+DESCRIPTION:Conductor: Tomáš Hanus\nGrandmother Buryja: Elena Zaremba\nJenufa: Asmik Grigorian\nKostelnicka: Nina Stemme\nLaca: Sean Panikkar\nŠteva: Ryan Capozzo
+DURATION:PT3H30M
 DTSTART:20261128T180000Z
 SUMMARY:Met Opera: Jenufa
 UID:e7173fe9d269402d22ff6d3b53ffad8f
@@ -940,7 +966,7 @@ SUMMARY:Met Opera: Tosca
 UID:b686fe0f6c4ab7c56cd282669a3bebf1
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Aida: Angel Blue\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nPriestess: Katie Van Kooten\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
+DESCRIPTION:Aida: Marigona Qerkezi\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nPriestess: Katie Van Kooten\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
 DURATION:PT3H15M
 DTSTART:20270410T160000Z
 SUMMARY:Met Opera: Aida
@@ -968,14 +994,21 @@ SUMMARY:Met Opera: Aida
 UID:a3dfed8443d8ffb1ea62d8753693781c
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Conductor: Tomáš Hanus\nJenufa: Asmik Grigorian\nKostelnicka: Nina Stemme\nLaca: Allan Clayton\nŠteva: Sean Panikkar
-DURATION:PT3H
+DESCRIPTION:Conductor: Tomáš Hanus\nGrandmother Buryja: Elena Zaremba\nJenufa: Asmik Grigorian\nKostelnicka: Nina Stemme\nLaca: Sean Panikkar\nŠteva: Ryan Capozzo
+DURATION:PT3H30M
 DTSTART:20261121T180000Z
 SUMMARY:Met Opera: Jenufa
 UID:89530eba37ca0534b556abce01a69046
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Angel Blue\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Amartuvshin Enkhbat\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
+DESCRIPTION:Conductor: Yannick Nézet-Séguin\nSoloist: Elza van den Heever
+DURATION:PT3H
+DTSTART:20270610T230000Z
+SUMMARY:Met Opera: Mahler Symphony Number 8
+UID:9247272191e5130b223cb74352fc7635
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Amartuvshin Enkhbat\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
 DURATION:PT2H55M
 DTSTART:20270116T180000Z
 SUMMARY:Met Opera: Otello
@@ -1031,7 +1064,7 @@ SUMMARY:Met Opera: La Boheme
 UID:af832ed7cd19f17becd7de53f853460d
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Aida: Angel Blue\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nPriestess: Jasmin Ward\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
+DESCRIPTION:Aida: Ailyn Pérez\nAmneris: Judit Kutasi\nAmonasro: Quinn Kelsey\nConductor: Daniele Callegari\nKing: Huanhong Li\nMessenger: Robert Watson\nPriestess: Jasmin Ward\nRadamès: Michael Fabiano\nRamfis: Alexander Köpeczi
 DURATION:PT3H15M
 DTSTART:20270317T233000Z
 SUMMARY:Met Opera: Aida
@@ -1052,7 +1085,7 @@ SUMMARY:Met Opera: La Boheme
 UID:6433bf2c82ed208f20860ccf7af5d90c
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Benoit/Alcindoro: Donald Maxwell\nColline: Le Bu\nConductor: Ramón Tebar\nMarcello: Hansung Yoo\nMimì: Juliana Grigoryan\nMusetta: Rosa Feola\nRodolfo: Stephen Costello\nSchaunard: Gihoon	Kim
+DESCRIPTION:Benoit/Alcindoro: Donald Maxwell\nColline: Le Bu\nConductor: Ramón Tebar\nMarcello: Hansung Yoo\nMimì: Juliana Grigoryan\nMusetta: Rosa Feola\nRodolfo: Freddie De Tommaso\nSchaunard: Gihoon	Kim
 DURATION:PT3H5M
 DTSTART:20261007T233000Z
 SUMMARY:Met Opera: La Boheme
@@ -1066,14 +1099,14 @@ SUMMARY:Met Opera: Cosi fan Tutte
 UID:9cce31b9b71cb94c82968a5809cc96b5
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Bevins: Jonah Hoskins\nConductor: Yannick Nézet-Séguin\nLincoln: Peter Mattei\nMiss Elise Traynor: Anthony Roth Costanzo\nMr. Baron: Craig Colclough\nMrs. Baron: Stephanie Blythe\nMrs. Francis Hodge: Janai Brugger\nReverend: Christine Goerke\nThomas Havens: Joshua Blue\nVollman: Ryan McKinny\nWillie Lincoln: Michael Hurst
-DURATION:PT3H
+DESCRIPTION:Bevins: Jonah Hoskins\nConductor: Yannick Nézet-Séguin\nLincoln: Peter Mattei\nMiss Elise Traynor: Anthony Roth Costanzo\nMr. Baron: Craig Colclough\nMrs. Baron: Stephanie Blythe\nMrs. Francis Hodge: Janai Brugger\nReverend: Christine Goerke\nThomas Havens: Joshua Blue\nVollman: Ryan McKinny\nWillie Lincoln: Everett Sobers
+DURATION:PT2H40M
 DTSTART:20261115T010000Z
 SUMMARY:Met Opera: Lincoln in the Bardo
 UID:127df328a79569310a6bca3482375b4d
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cecil: Mihai Damian\nConductor: Enrique Mazzola\nElisabetta: Angela Meade\nLeicester: René Barbera\nMaria Stuarda: Lisette Oropesa\nTalbot: Adolfo Corrado
+DESCRIPTION:Anna: Meridian Prall\nCecil: Mihai Damian\nConductor: Enrique Mazzola\nElisabetta: Angela Meade\nLeicester: René Barbera\nMaria Stuarda: Lisette Oropesa\nTalbot: Adolfo Corrado
 DURATION:PT2H55M
 DTSTART:20261217T003000Z
 SUMMARY:Met Opera: Maria Stuarda
@@ -1088,7 +1121,7 @@ UID:82d3a7d5df432438b7b06edfe8f18b28
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Bevins: Jonah Hoskins\nConductor: Yannick Nézet-Séguin\nLincoln: Peter Mattei\nMiss Elise Traynor: Anthony Roth Costanzo\nMr. Baron: Craig Colclough\nMrs. Baron: Stephanie Blythe\nMrs. Francis Hodge: Janai Brugger\nReverend: Christine Goerke\nThomas Havens: Joshua Blue\nVollman: Ryan McKinny\nWillie Lincoln: Everett Sobers
-DURATION:PT3H
+DURATION:PT2H40M
 DTSTART:20261026T233000Z
 SUMMARY:Met Opera: Lincoln in the Bardo
 UID:71ff119ff6802048ca1cb3cd14b82fc8
@@ -1101,7 +1134,7 @@ SUMMARY:Met Opera: Tosca
 UID:9f133323aa77e9cfa3a562910d1dd409
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Benoit/Alcindoro: Donald Maxwell\nColline: Le Bu\nConductor: Ramón Tebar\nMarcello: Hansung Yoo\nMimì: Juliana Grigoryan\nMusetta: Rosa Feola\nRodolfo: Stephen Costello\nSchaunard: Gihoon	Kim
+DESCRIPTION:Benoit/Alcindoro: Donald Maxwell\nColline: Le Bu\nConductor: Ramón Tebar\nMarcello: Hansung Yoo\nMimì: Juliana Grigoryan\nMusetta: Rosa Feola\nRodolfo: Freddie De Tommaso\nSchaunard: Gihoon	Kim
 DURATION:PT3H5M
 DTSTART:20260925T233000Z
 SUMMARY:Met Opera: La Boheme
@@ -1113,6 +1146,12 @@ DURATION:PT3H35M
 DTSTART:20261219T003000Z
 SUMMARY:Met Opera: Samson et Dalila
 UID:51197a93cd1a231ace74d9076b65790d
+END:VEVENT
+BEGIN:VEVENT
+DURATION:PT3H
+DTSTART:20270321T190000Z
+SUMMARY:Met Opera: Laffont Grand Finals Concert
+UID:fd0727bd7c566e7082b89aff06aa9095
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Benoit/Alcindoro: Donald Maxwell\nColline: William Guanbo Su\nConductor: Ramón Tebar\nMarcello: Anthony Clark Evans\nMimì: Kristina Mkhitaryan\nMusetta: Inna Demenkova\nRodolfo: Adam Smith\nSchaunard: Ricardo José Rivera
@@ -1129,7 +1168,7 @@ SUMMARY:Met Opera: Samson et Dalila
 UID:72200ca4a886d9516d892be417499668
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Ashby: Harold Wilson\nBello: Ben Brady\nBilly Jackrabbit: Paul Corona\nConductor: Keri-Lynn Wilson\nDick Johnson: SeokJong Baek\nHarry: Joshua Blue\nJake Rance: Christopher Maltman\nLarkens: Thomas Glass\nMinnie: Vida Miknevičiūtė\nNick: William Burden\nSid: Jeongcheol Cha\nSonora: Ricardo José Rivera\nTrin: Alex Boyer\nWowkle: Sarah Saturnino
+DESCRIPTION:Ashby: Harold Wilson\nBello: Ben Brady\nBilly Jackrabbit: Paul Corona\nConductor: Keri-Lynn Wilson\nDick Johnson: SeokJong Baek\nHarry: Joshua Blue\nJack Rance: Christopher Maltman\nJake Rance: Christopher Maltman\nLarkens: Thomas Glass\nMinnie: Vida Miknevičiūtė\nNick: William Burden\nSid: Jeongcheol Cha\nSonora: Ricardo José Rivera\nTrin: Alex Boyer\nWowkle: Sarah Saturnino
 DURATION:PT3H
 DTSTART:20270131T010000Z
 SUMMARY:Met Opera: La Fanciulla del West
@@ -1137,7 +1176,7 @@ UID:22c2891818b670813bc711191527ef1c
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Bevins: Jonah Hoskins\nConductor: Yannick Nézet-Séguin\nLincoln: Peter Mattei\nMiss Elise Traynor: Anthony Roth Costanzo\nMr. Baron: Craig Colclough\nMrs. Baron: Stephanie Blythe\nMrs. Francis Hodge: Janai Brugger\nReverend: Christine Goerke\nThomas Havens: Joshua Blue\nVollman: Ryan McKinny\nWillie Lincoln: Everett Sobers
-DURATION:PT3H
+DURATION:PT2H40M
 DTSTART:20261112T003000Z
 SUMMARY:Met Opera: Lincoln in the Bardo
 UID:8dc7dab8338c2a86a732188224d36821
@@ -1150,7 +1189,7 @@ SUMMARY:Met Opera: Tosca
 UID:9f2ce9eb48cc4c3871cc6069f3379753
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cecil: Mihai Damian\nConductor: Enrique Mazzola\nElisabetta: Angela Meade\nLeicester: René Barbera\nMaria Stuarda: Lisette Oropesa\nTalbot: Adolfo Corrado
+DESCRIPTION:Anna: Meridian Prall\nCecil: Mihai Damian\nConductor: Enrique Mazzola\nElisabetta: Angela Meade\nLeicester: René Barbera\nMaria Stuarda: Lisette Oropesa\nTalbot: Adolfo Corrado
 DURATION:PT2H55M
 DTSTART:20261206T200000Z
 SUMMARY:Met Opera: Maria Stuarda
@@ -1164,14 +1203,14 @@ SUMMARY:Met Opera: Parsifal
 UID:0ad8c8aed7b9a5e23428e460abb16ed5
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Angel Blue\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Amartuvshin Enkhbat\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
+DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Amartuvshin Enkhbat\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
 DURATION:PT2H55M
 DTSTART:20270130T180000Z
 SUMMARY:Met Opera: Otello
 UID:f1d3a5ff977ba49d9624eaf2534b15c6
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Ashby: Harold Wilson\nBello: Ben Brady\nBilly Jackrabbit: Paul Corona\nConductor: Keri-Lynn Wilson\nDick Johnson: SeokJong Baek\nHarry: Joshua Blue\nJake Rance: Christopher Maltman\nLarkens: Thomas Glass\nMinnie: Vida Miknevičiūtė\nNick: William Burden\nSid: Jeongcheol Cha\nSonora: Ricardo José Rivera\nTrin: Alex Boyer\nWowkle: Sarah Saturnino
+DESCRIPTION:Ashby: Harold Wilson\nBello: Ben Brady\nBilly Jackrabbit: Paul Corona\nConductor: Keri-Lynn Wilson\nDick Johnson: SeokJong Baek\nHarry: Joshua Blue\nJack Rance: Christopher Maltman\nJake Rance: Christopher Maltman\nLarkens: Thomas Glass\nMinnie: Vida Miknevičiūtė\nNick: William Burden\nSid: Jeongcheol Cha\nSonora: Ricardo José Rivera\nTrin: Alex Boyer\nWowkle: Sarah Saturnino
 DURATION:PT3H
 DTSTART:20270123T180000Z
 SUMMARY:Met Opera: La Fanciulla del West
@@ -1248,7 +1287,7 @@ SUMMARY:Met Opera: Cosi fan Tutte
 UID:170edee18b83e59c2afa6b82dd501fb2
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:1st Lady: Jasmin Ward\n2nd Armed Man: Richard Bernstein\n2nd Lady: Briana Hunter\n2nd Priest: David Blalock\nConductor: Nicholas Carter\nMonostatos: Thomas Capobianco\nPamina: Emma Marhefka\nPapageno: Gordon Bintner\nQueen of the Night: Kathryn Lewek\nSarastro: In Sung Sim\nSpeaker: Nicholas Newton\nTamino: David Portillo
+DESCRIPTION:1st Lady: Jasmin Ward\n2nd Armed Man: Richard Bernstein\n2nd Lady: Briana Hunter\n2nd Priest: David Blalock\nConductor: Nicholas Carter\nMonostatos: Thomas Capobianco\nPamina: Emma Marhefka\nPapagena: Laura Santamaria\nPapageno: Gordon Bintner\nQueen of the Night: Kathryn Lewek\nSarastro: In Sung Sim\nSpeaker: Nicholas Newton\nTamino: David Portillo
 DURATION:PT1H30M
 DTSTART:20261224T170000Z
 SUMMARY:Met Opera: The Magic Flute
@@ -1256,14 +1295,14 @@ UID:c7e22236304ab07a1e6de38835e056ea
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Anna Sørensen: Elza van den Heever\nConductor: Dalia Stasevska\nFather Palmer: Kyle Ketelsen\nGeneral Audebert: James Creswell\nJonathan Dale: Ben Reisinger\nLt. Audebert: Mattia Olivieri\nLt. Gordon: Justin Austin\nLt. Horstmayer: Ryan McKinny\nNikolaus Sprink: Ben Bliss\nPonchel: Rolando Villazón
-DURATION:PT3H
+DURATION:PT2H33M
 DTSTART:20270404T000000Z
 SUMMARY:Met Opera: Silent Night
 UID:c62de55c8d24342bafc7e0dec57f9d5e
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Bevins: Jonah Hoskins\nConductor: Yannick Nézet-Séguin\nLincoln: Peter Mattei\nMiss Elise Traynor: Anthony Roth Costanzo\nMr. Baron: Craig Colclough\nMrs. Baron: Stephanie Blythe\nMrs. Francis Hodge: Janai Brugger\nReverend: Christine Goerke\nThomas Havens: Joshua Blue\nVollman: Ryan McKinny\nWillie Lincoln: Everett Sobers
-DURATION:PT3H
+DESCRIPTION:Bevins: Jonah Hoskins\nConductor: Yannick Nézet-Séguin\nDoodling Pennsylvanian: Scott Scully\nGinger Chap from Maine: Christopher Job\nLincoln: Peter Mattei\nMiss Elise Traynor: Anthony Roth Costanzo\nMr. Baron: Craig Colclough\nMrs. Baron: Stephanie Blythe\nMrs. Francis Hodge: Janai Brugger\nReverend: Christine Goerke\nThomas Havens: Joshua Blue\nVollman: Ryan McKinny\nWillie Lincoln: Everett Sobers
+DURATION:PT2H40M
 DTSTART:20261020T000000Z
 SUMMARY:Met Opera: Lincoln in the Bardo
 UID:8718101f9ce1001ebd983c901a718399
@@ -1277,7 +1316,7 @@ UID:4072298e91d41c965c8e7195a20e2b58
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Anna Sørensen: Elza van den Heever\nConductor: Dalia Stasevska\nFather Palmer: Kyle Ketelsen\nGeneral Audebert: James Creswell\nJonathan Dale: Ben Reisinger\nLt. Audebert: Mattia Olivieri\nLt. Gordon: Justin Austin\nLt. Horstmayer: Ryan McKinny\nNikolaus Sprink: Ben Bliss\nPonchel: Rolando Villazón
-DURATION:PT3H
+DURATION:PT2H33M
 DTSTART:20270323T000000Z
 SUMMARY:Met Opera: Silent Night
 UID:f34f7ea7222a19f6439d87c70c096cab
@@ -1290,21 +1329,21 @@ SUMMARY:Met Opera: Tosca
 UID:1fa334226bffa2bdc972afd9d5eab1d5
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Ashby: Harold Wilson\nBello: Ben Brady\nBilly Jackrabbit: Paul Corona\nConductor: Keri-Lynn Wilson\nDick Johnson: SeokJong Baek\nHarry: Joshua Blue\nJake Rance: Christopher Maltman\nLarkens: Thomas Glass\nMinnie: Vida Miknevičiūtė\nNick: William Burden\nSid: Jeongcheol Cha\nSonora: Ricardo José Rivera\nTrin: Alex Boyer\nWowkle: Sarah Saturnino
+DESCRIPTION:Ashby: Harold Wilson\nBello: Ben Brady\nBilly Jackrabbit: Paul Corona\nConductor: Keri-Lynn Wilson\nDick Johnson: SeokJong Baek\nHarry: Joshua Blue\nJack Rance: Christopher Maltman\nJake Rance: Christopher Maltman\nLarkens: Thomas Glass\nMinnie: Vida Miknevičiūtė\nNick: William Burden\nSid: Jeongcheol Cha\nSonora: Ricardo José Rivera\nTrin: Alex Boyer\nWowkle: Sarah Saturnino
 DURATION:PT3H
 DTSTART:20261231T233000Z
 SUMMARY:Met Opera: La Fanciulla del West
 UID:17e5418cd279f0ed7329097deef4ca4e
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:1st Lady: Jasmin Ward\n2nd Armed Man: Richard Bernstein\n2nd Lady: Briana Hunter\n2nd Priest: David Blalock\nConductor: Patrick Furrer\nMonostatos: Thomas Capobianco\nPamina: Kathryn Lewek\nPapageno: Gordon Bintner\nQueen of the Night: Jeni Houser\nSarastro: In Sung Sim\nSpeaker: Nicholas Newton\nTamino: David Portillo
+DESCRIPTION:1st Lady: Jasmin Ward\n2nd Armed Man: Richard Bernstein\n2nd Lady: Briana Hunter\n2nd Priest: David Blalock\nConductor: Patrick Furrer\nMonostatos: Thomas Capobianco\nPamina: Kathryn Lewek\nPapagena: Laura Santamaria\nPapageno: Gordon Bintner\nQueen of the Night: Jeni Houser\nSarastro: In Sung Sim\nSpeaker: Nicholas Newton\nTamino: David Portillo
 DURATION:PT1H30M
 DTSTART:20261226T230000Z
 SUMMARY:Met Opera: The Magic Flute
 UID:b6f88eab567b213a1f6ebd5401a2906f
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Benoit/Alcindoro: Donald Maxwell\nColline: Le Bu\nConductor: Ramón Tebar\nMarcello: Hansung Yoo\nMimì: Juliana Grigoryan\nMusetta: Rosa Feola\nRodolfo: Stephen Costello\nSchaunard: Gihoon	Kim
+DESCRIPTION:Benoit/Alcindoro: Donald Maxwell\nColline: Le Bu\nConductor: Ramón Tebar\nMarcello: Hansung Yoo\nMimì: Juliana Grigoryan\nMusetta: Rosa Feola\nRodolfo: Adam Smith\nSchaunard: Gihoon	Kim
 DURATION:PT3H5M
 DTSTART:20261004T000000Z
 SUMMARY:Met Opera: La Boheme
