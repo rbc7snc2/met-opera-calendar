@@ -31,7 +31,7 @@ UID:a635e310393ff7d4b694eef1647d2038
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Abimélech: Alfred Walker\nConductor: Giacomo Sagripanti\nDalila: Aigul Akhmetshina\nHigh Priest of Dagon: Quinn Kelsey\nOld Hebrew: Morris Robinson\nSamson: Clay Hilley
-DURATION:PT3H35M
+DURATION:PT3H20M
 DTSTART:20261202T003000Z
 SUMMARY:Met Opera: Samson et Dalila
 UID:49683af9114ef8f2d88df6e083653172
@@ -143,7 +143,7 @@ UID:1283296f2235bd13df160a95b6d4e545
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Conductor: Tomáš Hanus\nGrandmother Buryja: Elena Zaremba\nJenufa: Asmik Grigorian\nKostelnicka: Nina Stemme\nLaca: Sean Panikkar\nŠteva: Ryan Capozzo
-DURATION:PT3H30M
+DURATION:PT3H5M
 DTSTART:20261201T003000Z
 SUMMARY:Met Opera: Jenufa
 UID:343f82bf1c9b452e631c8b95ae7c4fff
@@ -192,20 +192,20 @@ UID:59ea4626e7a95c79214f6ae7fb54f8cd
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Abimélech: Alfred Walker\nConductor: Giacomo Sagripanti\nDalila: Aigul Akhmetshina\nHigh Priest of Dagon: Quinn Kelsey\nOld Hebrew: Morris Robinson\nSamson: Clay Hilley
-DURATION:PT3H35M
+DURATION:PT3H20M
 DTSTART:20261128T003000Z
 SUMMARY:Met Opera: Samson et Dalila
 UID:aaca0dccf288c109b1d214833485a6b6
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Amartuvshin Enkhbat\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
+DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Vladislav Sulimsky\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
 DURATION:PT2H55M
 DTSTART:20270112T000000Z
 SUMMARY:Met Opera: Otello
 UID:de869dfc6a27bc1e513835f52a85c555
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Amartuvshin Enkhbat\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
+DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Vladislav Sulimsky\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
 DURATION:PT2H55M
 DTSTART:20270121T000000Z
 SUMMARY:Met Opera: Otello
@@ -226,7 +226,7 @@ SUMMARY:Met Opera: The Magic Flute
 UID:ea4cbc9dfe10e55446037b2c8c871627
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Amartuvshin Enkhbat\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
+DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Vladislav Sulimsky\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
 DURATION:PT2H55M
 DTSTART:20270124T010000Z
 SUMMARY:Met Opera: Otello
@@ -325,7 +325,7 @@ UID:006b71992c6dcf5889bbb5baea7b562f
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Abimélech: Alfred Walker\nConductor: Giacomo Sagripanti\nDalila: Aigul Akhmetshina\nHigh Priest of Dagon: Quinn Kelsey\nOld Hebrew: Morris Robinson\nSamson: Clay Hilley
-DURATION:PT3H35M
+DURATION:PT3H20M
 DTSTART:20261224T003000Z
 SUMMARY:Met Opera: Samson et Dalila
 UID:46a9236e0e60dbdb1aae9465d8f14e3a
@@ -499,7 +499,7 @@ UID:5804d254d59a12d1488d16770638a48b
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Conductor: Tomáš Hanus\nGrandmother Buryja: Elena Zaremba\nJenufa: Asmik Grigorian\nKostelnicka: Nina Stemme\nLaca: Sean Panikkar\nŠteva: Ryan Capozzo
-DURATION:PT3H30M
+DURATION:PT3H5M
 DTSTART:20261205T003000Z
 SUMMARY:Met Opera: Jenufa
 UID:9a1f5a6b8712b2bb86534704f634b013
@@ -533,7 +533,7 @@ SUMMARY:Met Opera: La Fanciulla del West
 UID:c5ccc7921d29f5ced23419d0e4025a0e
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Amartuvshin Enkhbat\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
+DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Nikoloz Lagvilava\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
 DURATION:PT2H55M
 DTSTART:20270127T003000Z
 SUMMARY:Met Opera: Otello
@@ -652,7 +652,7 @@ UID:7e4519c32b7bcf73c07bc623c12f110c
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Conductor: Tomáš Hanus\nGrandmother Buryja: Elena Zaremba\nJenufa: Asmik Grigorian\nKostelnicka: Nina Stemme\nLaca: Sean Panikkar\nŠteva: Ryan Capozzo
-DURATION:PT3H30M
+DURATION:PT3H5M
 DTSTART:20261117T003000Z
 SUMMARY:Met Opera: Jenufa
 UID:1e8a75241cdeaf167c875af8f0490952
@@ -715,7 +715,7 @@ UID:7f82550f350f04dc79e21a71cf982bef
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Abimélech: Alfred Walker\nConductor: Giacomo Sagripanti\nDalila: Aigul Akhmetshina\nHigh Priest of Dagon: Quinn Kelsey\nOld Hebrew: Morris Robinson\nSamson: Clay Hilley
-DURATION:PT3H35M
+DURATION:PT3H20M
 DTSTART:20261209T003000Z
 SUMMARY:Met Opera: Samson et Dalila
 UID:5dc5b47f02c0a380aa3867b69dbade9e
@@ -918,7 +918,7 @@ UID:236c17cf48e99a22f2cbcdc74f1525bc
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Conductor: Tomáš Hanus\nGrandmother Buryja: Elena Zaremba\nJenufa: Asmik Grigorian\nKostelnicka: Nina Stemme\nLaca: Sean Panikkar\nŠteva: Ryan Capozzo
-DURATION:PT3H30M
+DURATION:PT3H5M
 DTSTART:20261124T003000Z
 SUMMARY:Met Opera: Jenufa
 UID:247df241359628476687561e3e59503d
@@ -932,14 +932,14 @@ UID:81a1c384bfab859d75b791d21bc50bc9
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Conductor: Tomáš Hanus\nGrandmother Buryja: Elena Zaremba\nJenufa: Asmik Grigorian\nKostelnicka: Nina Stemme\nLaca: Sean Panikkar\nŠteva: Ryan Capozzo
-DURATION:PT3H30M
+DURATION:PT3H5M
 DTSTART:20261128T180000Z
 SUMMARY:Met Opera: Jenufa
 UID:e7173fe9d269402d22ff6d3b53ffad8f
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Abimélech: Alfred Walker\nConductor: Giacomo Sagripanti\nDalila: Aigul Akhmetshina\nHigh Priest of Dagon: Quinn Kelsey\nOld Hebrew: Morris Robinson\nSamson: Clay Hilley
-DURATION:PT3H35M
+DURATION:PT3H20M
 DTSTART:20261205T170000Z
 SUMMARY:Met Opera: Samson et Dalila
 UID:7f7c6950357206be0bf2eb9022be9d39
@@ -995,7 +995,7 @@ UID:a3dfed8443d8ffb1ea62d8753693781c
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Conductor: Tomáš Hanus\nGrandmother Buryja: Elena Zaremba\nJenufa: Asmik Grigorian\nKostelnicka: Nina Stemme\nLaca: Sean Panikkar\nŠteva: Ryan Capozzo
-DURATION:PT3H30M
+DURATION:PT3H5M
 DTSTART:20261121T180000Z
 SUMMARY:Met Opera: Jenufa
 UID:89530eba37ca0534b556abce01a69046
@@ -1008,7 +1008,7 @@ SUMMARY:Met Opera: Mahler Symphony Number 8
 UID:9247272191e5130b223cb74352fc7635
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Amartuvshin Enkhbat\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
+DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Vladislav Sulimsky\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
 DURATION:PT2H55M
 DTSTART:20270116T180000Z
 SUMMARY:Met Opera: Otello
@@ -1016,7 +1016,7 @@ UID:a166c0c5fbc19e087fae9026b7efe861
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Abimélech: Alfred Walker\nConductor: Giacomo Sagripanti\nDalila: Aigul Akhmetshina\nHigh Priest of Dagon: Quinn Kelsey\nOld Hebrew: Morris Robinson\nSamson: Clay Hilley
-DURATION:PT3H35M
+DURATION:PT3H20M
 DTSTART:20261213T010000Z
 SUMMARY:Met Opera: Samson et Dalila
 UID:95b486edd0f005e245e9af8ddff2158f
@@ -1142,7 +1142,7 @@ UID:b4cc833dfc03cb8da70a2f26bb9f4ed1
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Abimélech: Alfred Walker\nConductor: Giacomo Sagripanti\nDalila: Aigul Akhmetshina\nHigh Priest of Dagon: Quinn Kelsey\nOld Hebrew: Morris Robinson\nSamson: Clay Hilley
-DURATION:PT3H35M
+DURATION:PT3H20M
 DTSTART:20261219T003000Z
 SUMMARY:Met Opera: Samson et Dalila
 UID:51197a93cd1a231ace74d9076b65790d
@@ -1162,7 +1162,7 @@ UID:7243e097fc7b2ee267f8aa4aab27e018
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Abimélech: Thomas Hall\nConductor: Giacomo Sagripanti\nDalila: Aigul Akhmetshina\nHigh Priest of Dagon: Quinn Kelsey\nOld Hebrew: Morris Robinson\nSamson: Clay Hilley
-DURATION:PT3H35M
+DURATION:PT3H20M
 DTSTART:20261216T003000Z
 SUMMARY:Met Opera: Samson et Dalila
 UID:72200ca4a886d9516d892be417499668
@@ -1203,7 +1203,7 @@ SUMMARY:Met Opera: Parsifal
 UID:0ad8c8aed7b9a5e23428e460abb16ed5
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Amartuvshin Enkhbat\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
+DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Vladislav Sulimsky\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
 DURATION:PT2H55M
 DTSTART:20270130T180000Z
 SUMMARY:Met Opera: Otello
@@ -1252,7 +1252,7 @@ SUMMARY:Met Opera: Tosca
 UID:ca20fbea814adb7c406b9a898efb38cf
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Conductor: Carlo Rizzi\nCreonte: Alexandros Stavrakakis\nGiasone: Michael Spyres\nGlauce: Elena Villalón\nLeader of the King's Guards: Brian Major\nMedea: Sonya Yoncheva\nNeris: Victoria Karkacheva
+DESCRIPTION:Conductor: Carlo Rizzi\nCreonte: Alexandros Stavrakakis\nGiasone: Michael Spyres\nGlauce: Elena Villalón\nLeader of the King's Guards: Brian Major\nMedea: Chiara Isotton\nNeris: Victoria Karkacheva
 DURATION:PT2H50M
 DTSTART:20261120T010000Z
 SUMMARY:Met Opera: Medea
