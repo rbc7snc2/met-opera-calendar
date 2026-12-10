@@ -198,14 +198,14 @@ SUMMARY:Met Opera: Samson et Dalila
 UID:aaca0dccf288c109b1d214833485a6b6
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Vladislav Sulimsky\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
+DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Gabriele Viviani\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
 DURATION:PT2H55M
 DTSTART:20270112T000000Z
 SUMMARY:Met Opera: Otello
 UID:de869dfc6a27bc1e513835f52a85c555
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Vladislav Sulimsky\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
+DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Gabriele Viviani\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
 DURATION:PT2H55M
 DTSTART:20270121T000000Z
 SUMMARY:Met Opera: Otello
@@ -226,7 +226,7 @@ SUMMARY:Met Opera: The Magic Flute
 UID:ea4cbc9dfe10e55446037b2c8c871627
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Vladislav Sulimsky\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
+DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Gabriele Viviani\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
 DURATION:PT2H55M
 DTSTART:20270124T010000Z
 SUMMARY:Met Opera: Otello
@@ -1008,7 +1008,7 @@ SUMMARY:Met Opera: Mahler Symphony Number 8
 UID:9247272191e5130b223cb74352fc7635
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Vladislav Sulimsky\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
+DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Gabriele Viviani\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
 DURATION:PT2H55M
 DTSTART:20270116T180000Z
 SUMMARY:Met Opera: Otello
@@ -1203,7 +1203,7 @@ SUMMARY:Met Opera: Parsifal
 UID:0ad8c8aed7b9a5e23428e460abb16ed5
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Vladislav Sulimsky\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
+DESCRIPTION:Cassio: Yongzhao Yu\nConductor: Daniele Rustioni\nDesdemona: Adriana González\nEmilia: Jennifer Johnson Cano\nHerald: David Crawford\nIago: Gabriele Viviani\nLodovico: Vitalij Kowaljow\nOtello: Michael Fabiano
 DURATION:PT2H55M
 DTSTART:20270130T180000Z
 SUMMARY:Met Opera: Otello
